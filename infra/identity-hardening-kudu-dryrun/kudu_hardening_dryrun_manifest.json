@@ -1,0 +1,24 @@
+{
+  "schema_version": "techie-identity-binding-hardening-kudu-dryrun-v1",
+  "mode": "transaction-rollback-dry-run-only",
+  "apply_capability": false,
+  "remote_directory": "/home/LogFiles/techie-identity-hardening-audit",
+  "required_pg_version": "8.22.0",
+  "entries": [
+    {
+      "name": "20260804_identity_binding_hardening.sql",
+      "sha256": "4E4D677AF23BF6781262F185FCC5C99338C112455294984CCAF2B1E59C310E53",
+      "bytes": 1694
+    },
+    {
+      "name": "20260804_identity_binding_hardening_dryrun_engine.js",
+      "sha256": "96BE661CC2D96337FD70CC95F6DEEAC8957C6A5917AEA7C6D34333CB9D1EC32D",
+      "bytes": 8756
+    },
+    {
+      "name": "20260804_identity_binding_hardening_dryrun_only.js",
+      "sha256": "611A3B1A0616A3DA19A8BA04E063630B7B8F17714BF0F0FCFC87722D60050772",
+      "bytes": 5459
+    }
+  ]
+}

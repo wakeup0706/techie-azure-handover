@@ -251,6 +251,188 @@ body {
   align-items: center;
 }
 
+.login-panel {
+  gap: 20px;
+}
+
+.auth-methods {
+  display: grid;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: 0 10px 28px rgba(77, 54, 37, 0.06);
+  overflow: hidden;
+}
+
+.auth-method-row {
+  width: 100%;
+  min-height: 112px;
+  padding: 20px 22px;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.auth-method-row:last-child {
+  border-bottom: 0;
+}
+
+.auth-method-row:not(:disabled):hover {
+  background: var(--background-soft);
+  box-shadow: inset 4px 0 0 var(--brand-primary);
+}
+
+.auth-method-row:not(:disabled):focus-visible {
+  outline: 3px solid rgba(217, 107, 31, 0.38);
+  outline-offset: -3px;
+}
+
+.auth-method-row:disabled {
+  background: var(--surface-muted);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.auth-method-content {
+  min-width: 0;
+  display: grid;
+  gap: 7px;
+}
+
+.auth-method-action {
+  flex: 0 0 auto;
+  min-width: 176px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1px solid var(--brand-primary);
+  border-radius: 999px;
+  color: var(--brand-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.auth-method-row:first-child .auth-method-action {
+  background: var(--brand-primary);
+  color: var(--text-inverse);
+}
+
+.auth-method-row:disabled .auth-method-action {
+  border-color: var(--border-strong);
+  color: var(--text-muted);
+}
+
+.auth-method-heading {
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.auth-method-name {
+  font-family: "Sora", "Noto Sans JP", sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.auth-method-badge {
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: rgba(217, 107, 31, 0.12);
+  color: var(--brand-deep);
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.auth-method-badge-test {
+  background: rgba(75, 114, 138, 0.12);
+  color: var(--info);
+}
+
+.auth-method-badge-construction {
+  background: rgba(107, 90, 77, 0.12);
+  color: var(--text-secondary);
+}
+
+.auth-method-detail,
+.auth-guidance p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.auth-method-detail {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.auth-method-row:disabled .auth-method-detail {
+  color: var(--text-muted);
+}
+
+.auth-guidance {
+  padding: 16px 18px;
+  border-left: 4px solid var(--brand-primary);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: var(--background-soft);
+  display: grid;
+  gap: 6px;
+  color: var(--text-secondary);
+}
+
+.auth-guidance strong {
+  color: var(--text-primary);
+}
+
+.auth-secondary-actions {
+  padding-top: 2px;
+}
+
+.native-auth-form {
+  width: min(100%, 620px);
+  display: grid;
+  gap: 18px;
+}
+
+.native-auth-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.native-auth-form input {
+  min-height: 52px;
+  padding: 0 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-primary);
+  font: inherit;
+}
+
+.native-auth-form input:focus-visible {
+  outline: 3px solid rgba(217, 107, 31, 0.30);
+  outline-offset: 2px;
+  border-color: var(--brand-primary);
+}
+
 .notice {
   padding: 14px 16px;
   border: 1px solid rgba(75, 114, 138, 0.22);
@@ -603,6 +785,7 @@ body {
   .core-grid {
     grid-template-columns: 1fr;
   }
+
 }
 
 @media (max-width: 760px) {
@@ -621,6 +804,24 @@ body {
   .support-card {
     padding: 20px;
     border-radius: 20px;
+  }
+
+  .page-panel {
+    padding: 20px;
+  }
+
+  .auth-method-row {
+    min-height: 0;
+    padding: 18px;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .auth-method-action {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
   }
 
   .hero-copy h1 {
